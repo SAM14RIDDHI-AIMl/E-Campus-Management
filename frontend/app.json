@@ -1,0 +1,9 @@
+{
+  "name": "E-Campus Management",
+  "short_name": "E-Campus",
+  "description": "Web dashboard for campus attendance, notifications, internships, placements, and administration.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102a43"
+}

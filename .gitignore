@@ -1,0 +1,12 @@
+.env
+.env.local
+node_modules/
+.expo/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+.DS_Store
+backend/local_admin_only.sqlite3
